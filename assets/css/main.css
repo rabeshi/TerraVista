@@ -4621,3 +4621,21 @@ blockquote h4 {
 /*======================================
 	End Footer	CSS
 ========================================*/
+/* Toolbar: give contact details more room so email, phone and address stay on one line */
+@media (min-width: 992px) {
+  .header .toolbar-area .row > .col-lg-8 {
+    flex: 0 0 auto;
+    width: 83.333333%;
+    max-width: 83.333333%;
+  }
+  .header .toolbar-area .row > .col-lg-4 {
+    flex: 0 0 auto;
+    width: 16.666667%;
+    max-width: 16.666667%;
+  }
+}
+@media (min-width: 1200px) {
+  .header .toolbar-area .toolbar-contact {
+    white-space: nowrap;
+  }
+}
